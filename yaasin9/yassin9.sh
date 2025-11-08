@@ -88,7 +88,7 @@ display_banner() {
                                                                                            𝒟𝒶𝓇𝒾 : 𝒮𝒶𝒽𝒶𝓎𝒶 𝒜𝒷𝒹𝒾
                                                                         
 EOF
-    echo -e "${RESET}${YELLOW}* GitHub: {RESET}"
+    echo -e "${RESET}${YELLOW}* GitHub: https://github.com/ikhtisari/yassin9.git {RESET}"
     echo
     echo -e "${GREEN}Tukar STOKIN anda kepada 127.0.0.1:9050${RESET}"
     echo
